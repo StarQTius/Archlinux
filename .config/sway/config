@@ -12,6 +12,7 @@ set $transparent_color #00000000
 set $mod Mod4
 
 set $menu swaymsg exec -- kitty --override background_opacity=0 --title __menu --class __menu $ui_dir/menu.fish
+set $move_sfx pw-play /home/paulin/Media/ui_move.wav
 for_window [title="__menu"] \
   border pixel 1, \
   floating enable, \
@@ -23,68 +24,68 @@ for_window [title="__menu"] \
 
 exec_always swayidle -w before-sleep "physlock -dms"
 
-bindsym $mod+Return exec kitty
-bindsym $mod+d exec $menu
+bindsym $mod+Return exec swaymsg exec -- kitty && $move_sfx
+bindsym $mod+d exec $menu && $move_sfx
 bindsym $mod+b blur enable
 bindsym $mod+u blur disable
 bindsym $mod+Shift+q kill
 bindsym $mod+Shift+c reload
 bindsym $mod+Shift+e exit
-bindsym $mod+Left focus left
-bindsym $mod+Down focus down
-bindsym $mod+Up focus up
-bindsym $mod+Right focus right
-bindsym $mod+Shift+Left move left
-bindsym $mod+Shift+Down move down
-bindsym $mod+Shift+Up move up
-bindsym $mod+Shift+Right move right
-bindsym $mod+Tab focus output eDP-1
-bindsym $mod+KP_Add focus output DP-1
-bindsym $mod+Shift+Tab move container to output eDP-1
-bindsym $mod+Shift+KP_Add move container to output DP-1
-bindsym $mod+1 exec ~/utils/bin/xworkspace 1
-bindsym $mod+2 exec ~/utils/bin/xworkspace 2
-bindsym $mod+3 exec ~/utils/bin/xworkspace 3
-bindsym $mod+4 exec ~/utils/bin/xworkspace 4
-bindsym $mod+5 exec ~/utils/bin/xworkspace 5
-bindsym $mod+6 exec ~/utils/bin/xworkspace 6
-bindsym $mod+7 exec ~/utils/bin/xworkspace 7
-bindsym $mod+8 exec ~/utils/bin/xworkspace 8
-bindsym $mod+9 exec ~/utils/bin/xworkspace 9
-bindsym $mod+0 exec ~/utils/bin/xworkspace 10
-bindsym $mod+Shift+1 exec ~/utils/bin/xmove2workspace 1
-bindsym $mod+Shift+2 exec ~/utils/bin/xmove2workspace 2
-bindsym $mod+Shift+3 exec ~/utils/bin/xmove2workspace 3
-bindsym $mod+Shift+4 exec ~/utils/bin/xmove2workspace 4
-bindsym $mod+Shift+5 exec ~/utils/bin/xmove2workspace 5
-bindsym $mod+Shift+6 exec ~/utils/bin/xmove2workspace 6
-bindsym $mod+Shift+7 exec ~/utils/bin/xmove2workspace 7
-bindsym $mod+Shift+8 exec ~/utils/bin/xmove2workspace 8
-bindsym $mod+Shift+9 exec ~/utils/bin/xmove2workspace 9
-bindsym $mod+Shift+0 exec ~/utils/bin/xmove2workspace 10
-bindsym $mod+ampersand exec ~/utils/bin/xworkspace 1
-bindsym $mod+eacute exec ~/utils/bin/xworkspace 2
-bindsym $mod+quotedbl exec ~/utils/bin/xworkspace 3
-bindsym $mod+apostrophe exec ~/utils/bin/xworkspace 4
-bindsym $mod+parenleft exec ~/utils/bin/xworkspace 5
-bindsym $mod+minus exec ~/utils/bin/xworkspace 6
-bindsym $mod+egrave exec ~/utils/bin/xworkspace 7
-bindsym $mod+underscore exec ~/utils/bin/xworkspace 8
-bindsym $mod+ccedilla exec ~/utils/bin/xworkspace 9
-bindsym $mod+agrave exec ~/utils/bin/xworkspace 10
-bindsym $mod+Shift+ampersand exec ~/utils/bin/xmove2workspace 1
-bindsym $mod+Shift+eacute exec ~/utils/bin/xmove2workspace 2
-bindsym $mod+Shift+quotedbl exec ~/utils/bin/xmove2workspace 3
-bindsym $mod+Shift+apostrophe exec ~/utils/bin/xmove2workspace 4
-bindsym $mod+Shift+parenleft exec ~/utils/bin/xmove2workspace 5
-bindsym $mod+Shift+minus exec ~/utils/bin/xmove2workspace 6
-bindsym $mod+Shift+egrave exec ~/utils/bin/xmove2workspace 7
-bindsym $mod+Shift+underscore exec ~/utils/bin/xmove2workspace 8
-bindsym $mod+Shift+ccedilla exec ~/utils/bin/xmove2workspace 9
-bindsym $mod+Shift+agrave exec ~/utils/bin/xmove2workspace 10
+bindsym $mod+Left exec swaymsg focus left && $move_sfx
+bindsym $mod+Down exec swaymsg focus down && $move_sfx
+bindsym $mod+Up exec swaymsg focus up && $move_sfx
+bindsym $mod+Right exec swaymsg focus right && $move_sfx
+bindsym $mod+Shift+Left exec swaymsg move left && $move_sfx
+bindsym $mod+Shift+Down exec swaymsg move down && $move_sfx
+bindsym $mod+Shift+Up exec swaymsg move up && $move_sfx
+bindsym $mod+Shift+Right exec swaymsg move right && $move_sfx
+bindsym $mod+Tab exec swaymsg focus output eDP-1 && $move_sfx
+bindsym $mod+KP_Add exec swaymsg focus output DP-1 && $move_sfx
+bindsym $mod+Shift+Tab exec swaymsg move container to output eDP-1 && $move_sfx
+bindsym $mod+Shift+KP_Add exec swaymsg move container to output DP-1 && $move_sfx
+bindsym $mod+1 exec ~/utils/bin/xworkspace 1 && $move_sfx
+bindsym $mod+2 exec ~/utils/bin/xworkspace 2 && $move_sfx
+bindsym $mod+3 exec ~/utils/bin/xworkspace 3 && $move_sfx
+bindsym $mod+4 exec ~/utils/bin/xworkspace 4 && $move_sfx
+bindsym $mod+5 exec ~/utils/bin/xworkspace 5 && $move_sfx
+bindsym $mod+6 exec ~/utils/bin/xworkspace 6 && $move_sfx
+bindsym $mod+7 exec ~/utils/bin/xworkspace 7 && $move_sfx
+bindsym $mod+8 exec ~/utils/bin/xworkspace 8 && $move_sfx
+bindsym $mod+9 exec ~/utils/bin/xworkspace 9 && $move_sfx
+bindsym $mod+0 exec ~/utils/bin/xworkspace 10 && $move_sfx
+bindsym $mod+Shift+1 exec ~/utils/bin/xmove2workspace 1 && $move_sfx
+bindsym $mod+Shift+2 exec ~/utils/bin/xmove2workspace 2 && $move_sfx
+bindsym $mod+Shift+3 exec ~/utils/bin/xmove2workspace 3 && $move_sfx
+bindsym $mod+Shift+4 exec ~/utils/bin/xmove2workspace 4 && $move_sfx
+bindsym $mod+Shift+5 exec ~/utils/bin/xmove2workspace 5 && $move_sfx
+bindsym $mod+Shift+6 exec ~/utils/bin/xmove2workspace 6 && $move_sfx
+bindsym $mod+Shift+7 exec ~/utils/bin/xmove2workspace 7 && $move_sfx
+bindsym $mod+Shift+8 exec ~/utils/bin/xmove2workspace 8 && $move_sfx
+bindsym $mod+Shift+9 exec ~/utils/bin/xmove2workspace 9 && $move_sfx
+bindsym $mod+Shift+0 exec ~/utils/bin/xmove2workspace 10 && $move_sfx
+bindsym $mod+ampersand exec ~/utils/bin/xworkspace 1 && $move_sfx
+bindsym $mod+eacute exec ~/utils/bin/xworkspace 2 && $move_sfx
+bindsym $mod+quotedbl exec ~/utils/bin/xworkspace 3 && $move_sfx
+bindsym $mod+apostrophe exec ~/utils/bin/xworkspace 4 && $move_sfx
+bindsym $mod+parenleft exec ~/utils/bin/xworkspace 5 && $move_sfx
+bindsym $mod+minus exec ~/utils/bin/xworkspace 6 && $move_sfx
+bindsym $mod+egrave exec ~/utils/bin/xworkspace 7 && $move_sfx
+bindsym $mod+underscore exec ~/utils/bin/xworkspace 8 && $move_sfx
+bindsym $mod+ccedilla exec ~/utils/bin/xworkspace 9 && $move_sfx
+bindsym $mod+agrave exec ~/utils/bin/xworkspace 10 && $move_sfx
+bindsym $mod+Shift+ampersand exec ~/utils/bin/xmove2workspace 1 && $move_sfx
+bindsym $mod+Shift+eacute exec ~/utils/bin/xmove2workspace 2 && $move_sfx
+bindsym $mod+Shift+quotedbl exec ~/utils/bin/xmove2workspace 3 && $move_sfx
+bindsym $mod+Shift+apostrophe exec ~/utils/bin/xmove2workspace 4 && $move_sfx
+bindsym $mod+Shift+parenleft exec ~/utils/bin/xmove2workspace 5 && $move_sfx
+bindsym $mod+Shift+minus exec ~/utils/bin/xmove2workspace 6 && $move_sfx
+bindsym $mod+Shift+egrave exec ~/utils/bin/xmove2workspace 7 && $move_sfx
+bindsym $mod+Shift+underscore exec ~/utils/bin/xmove2workspace 8 && $move_sfx
+bindsym $mod+Shift+ccedilla exec ~/utils/bin/xmove2workspace 9 && $move_sfx
+bindsym $mod+Shift+agrave exec ~/utils/bin/xmove2workspace 10 && $move_sfx
 bindsym $mod+f fullscreen
-bindsym XF86AudioRaiseVolume exec $ui_dir/control/audio.fish volume increase 2.5
-bindsym XF86AudioLowerVolume exec $ui_dir/control/audio.fish volume decrease 2.5
+bindsym XF86AudioRaiseVolume exec $ui_dir/control/audio.fish volume increase 2.5 && $move_sfx
+bindsym XF86AudioLowerVolume exec $ui_dir/control/audio.fish volume decrease 2.5 && $move_sfx
 bindsym XF86AudioMute exec $ui_dir/control/audio.fish toggle_mute
 bindsym XF86AudioPrev exec $ui_dir/control/audio.fish previous
 bindsym XF86AudioNext exec $ui_dir/control/audio.fish next
@@ -117,7 +118,7 @@ exec --no-startup-id systemctl --user import-environment
 exec awww-daemon
 exec_always mako
 exec_always autotiling
-exec_always sleep 3 && pw-play /home/paulin/Media/ui_startup.wav
+exec sleep 3 && pw-play /home/paulin/Media/ui_startup.wav
 exec $ui_dir/idle_widget.fish "$transparent_color" "$selected_border_color" "$font_color" "$hint_border_color"
 workspace 1 output eDP-1
 workspace 11 output DP-1
