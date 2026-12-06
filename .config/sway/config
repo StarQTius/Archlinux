@@ -117,7 +117,7 @@ exec --no-startup-id systemctl --user import-environment
 exec awww-daemon
 exec_always mako
 exec_always autotiling
-exec play /home/paulin/Media/ui_startup.wav
+exec pw-play /home/paulin/Media/ui_startup.wav
 exec $ui_dir/idle_widget.fish "$transparent_color" "$selected_border_color" "$font_color" "$hint_border_color"
 workspace 1 output eDP-1
 workspace 11 output DP-1
