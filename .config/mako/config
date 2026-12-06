@@ -1,0 +1,11 @@
+font=Ubuntu Mono 12
+background-color=#00000000
+border-color=#ffffff
+border-size=1
+border-radius=5
+layer=overlay
+margin=5,0
+outer-margin=1,5
+padding=15,30
+on-notify=exec swaymsg 'layer_effects "notifications" blur enable' && pw-play /home/paulin/Media/ui_popup.wav
+width=700

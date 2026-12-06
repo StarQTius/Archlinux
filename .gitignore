@@ -10,6 +10,7 @@
 !.config/
 !.config/alacritty/
 !.config/fish/
+!.config/mako/
 !.config/nvim/
 !.config/qutebrowser/
 !.config/sway/
