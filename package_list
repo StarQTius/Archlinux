@@ -85,6 +85,7 @@ rclone
 refind
 rustup
 seahorse
+signal-desktop
 smartmontools
 starship
 strace
@@ -117,5 +118,6 @@ xdg-desktop-portal-wlr
 xorg-xwayland
 yay-bin
 yt-dlp
+zapzap
 zathura
 zathura-pdf-mupdf
