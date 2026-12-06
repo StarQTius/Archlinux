@@ -26,9 +26,9 @@ exec_always swayidle -w before-sleep "physlock -dms"
 
 bindsym $mod+Return exec swaymsg exec -- kitty && $move_sfx
 bindsym $mod+d exec $menu && $move_sfx
-bindsym $mod+b blur enable
-bindsym $mod+u blur disable
-bindsym $mod+Shift+q kill
+bindsym $mod+b exec swaymsg blur enable && $move_sfx
+bindsym $mod+u exec swaymsg blur disable && $move_sfx
+bindsym $mod+q exec swaymsg kill && $move_sfx
 bindsym $mod+Shift+c reload
 bindsym $mod+Shift+e exit
 bindsym $mod+Left exec swaymsg focus left && $move_sfx
@@ -92,6 +92,7 @@ bindsym XF86AudioNext exec $ui_dir/control/audio.fish next
 bindsym XF86AudioPlay exec $ui_dir/control/audio.fish toggle_play
 bindsym XF86MonBrightnessUp exec $ui_dir/control/brightness.fish increase 5
 bindsym XF86MonBrightnessDown exec $ui_dir/control/brightness.fish decrease 5
+bindsym ctrl+q true
 
 bar {
     position top

@@ -10,6 +10,7 @@ base
 base-devel
 bass-fish
 bat
+betterbird-bin
 bluetui
 bluez
 bluez-libs
@@ -74,6 +75,7 @@ physlock
 pipewire
 pipewire-alsa
 playerctl
+protonmail-bridge
 pulsemixer
 pyenv
 python
