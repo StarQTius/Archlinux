@@ -25,6 +25,7 @@ end
 
 if which "$user_choice"
   history append "$user_choice"
+  swaymsg exec -- pw-play ~/Media/ui_press.wav
   swaymsg exec -- "$user_choice"
 else
   notify-send --urgency normal "'$user_choice': command not found"

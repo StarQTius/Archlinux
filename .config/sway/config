@@ -12,7 +12,7 @@ set $transparent_color #00000000
 set $mod Mod4
 
 set $menu swaymsg exec -- kitty --override background_opacity=0 --title __menu --class __menu $ui_dir/menu.fish
-set $move_sfx pw-play /home/paulin/Media/ui_move.wav
+set $move_sfx pw-play /home/paulin/Media/ui_move.wav --volume=4
 for_window [title="__menu"] \
   border pixel 1, \
   floating enable, \
@@ -123,6 +123,7 @@ exec sleep 1 && pw-play /home/paulin/Media/ui_startup.wav
 exec $ui_dir/idle_widget.fish "$transparent_color" "$selected_border_color" "$font_color" "$hint_border_color"
 exec zapzap
 exec signal-desktop
+exec stalonetray -c ~/.config/stalonetray/stalonetrayrc
 exec sleep 5 && betterbird
 exec protonmail-bridge-core --cli
 workspace 1 output eDP-1

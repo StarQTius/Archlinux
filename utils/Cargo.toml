@@ -19,3 +19,7 @@ path = "xmove2workspace.rs"
 [[bin]]
 name = "process_watcher"
 path = "process_watcher.rs"
+
+[[bin]]
+name = "thermal_watcher"
+path = "thermal_watcher.rs"

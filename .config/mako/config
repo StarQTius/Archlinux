@@ -7,5 +7,5 @@ layer=overlay
 margin=5,0
 outer-margin=1,5
 padding=15,30
-on-notify=exec swaymsg 'layer_effects "notifications" blur enable' && pw-play /home/paulin/Media/ui_popup.wav
+on-notify=exec swaymsg 'layer_effects "notifications" blur enable' && pw-play /home/paulin/Media/ui_popup.wav --volume=0.35
 width=700
