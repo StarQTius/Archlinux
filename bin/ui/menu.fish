@@ -7,26 +7,34 @@ if test -n "$(pgrep --exact $this_script --ignore-ancestors)"
   exit 1
 end
 
-set user_choice (
-  history \
-  | nl \
-  | string match --regex "^\s*[0-9]+\s*[^ ]+" \
-  | sort --key=2 --key=1n \
-  | uniq --skip-fields=1 \
-  | sort --key=1n \
-  | string replace --regex "^\s*[0-9]+\s*([^ ]+)\$" "\$1" \
-  | fzf --reverse --print-query \
-  | tail --lines=1
-)
+for file in (find /usr/share/applications -name "*.desktop")
+  cat "$file" \
+  | dasel -i ini -o json \
+  | jq -r '
+    to_entries[]
+    | select(.key | startswith("Desktop Entry"))
+    | .value
+    | .Name + " " + .Comment' \
+  | read name comment
+
+  cat "$file" \
+  | dasel -i ini -o json \
+  | jq -r --arg name "$name" --arg comment "$comment" '
+    to_entries[]
+    | select(.key | startswith("Desktop"))
+    | .value
+    | $name + " — " + .Name + ":::" + $comment + ":::" + .Exec'
+end \
+| fzf \
+  --delimiter=":::" --with-nth="{1}" \
+  --preview="echo {2}" --preview-window="up,5,wrap" --preview-wrap-sign="" \
+| string replace --regex "^.*:::.*:::(.*)\$" "\$1" \
+| string replace --regex "%[fFuU]" "" \
+| read user_choice
 
 if test -z "$user_choice"
   exit 1
 end
 
-if which "$user_choice"
-  history append "$user_choice"
-  swaymsg exec -- pw-play ~/Media/ui_press.wav
-  swaymsg exec -- "$user_choice"
-else
-  notify-send --urgency normal "'$user_choice': command not found"
-end
+swaymsg exec -- pw-play ~/Media/ui_press.wav
+swaymsg exec -- $user_choice
