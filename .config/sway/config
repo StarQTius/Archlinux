@@ -53,16 +53,16 @@ bindsym $mod+7 exec ~/utils/bin/xworkspace 7 && $move_sfx
 bindsym $mod+8 exec ~/utils/bin/xworkspace 8 && $move_sfx
 bindsym $mod+9 exec ~/utils/bin/xworkspace 9 && $move_sfx
 bindsym $mod+0 exec ~/utils/bin/xworkspace 10 && $move_sfx
-bindsym $mod+Shift+1 exec ~/utils/bin/xmove2workspace 1 && $move_sfx
-bindsym $mod+Shift+2 exec ~/utils/bin/xmove2workspace 2 && $move_sfx
-bindsym $mod+Shift+3 exec ~/utils/bin/xmove2workspace 3 && $move_sfx
-bindsym $mod+Shift+4 exec ~/utils/bin/xmove2workspace 4 && $move_sfx
-bindsym $mod+Shift+5 exec ~/utils/bin/xmove2workspace 5 && $move_sfx
-bindsym $mod+Shift+6 exec ~/utils/bin/xmove2workspace 6 && $move_sfx
-bindsym $mod+Shift+7 exec ~/utils/bin/xmove2workspace 7 && $move_sfx
-bindsym $mod+Shift+8 exec ~/utils/bin/xmove2workspace 8 && $move_sfx
-bindsym $mod+Shift+9 exec ~/utils/bin/xmove2workspace 9 && $move_sfx
-bindsym $mod+Shift+0 exec ~/utils/bin/xmove2workspace 10 && $move_sfx
+bindsym $mod+Shift+1 exec ~/utils/bin/xmove2workspace 1 && ~/utils/bin/xworkspace 1 && $move_sfx
+bindsym $mod+Shift+2 exec ~/utils/bin/xmove2workspace 2 && ~/utils/bin/xworkspace 2 && $move_sfx
+bindsym $mod+Shift+3 exec ~/utils/bin/xmove2workspace 3 && ~/utils/bin/xworkspace 3 && $move_sfx
+bindsym $mod+Shift+4 exec ~/utils/bin/xmove2workspace 4 && ~/utils/bin/xworkspace 4 && $move_sfx
+bindsym $mod+Shift+5 exec ~/utils/bin/xmove2workspace 5 && ~/utils/bin/xworkspace 5 && $move_sfx
+bindsym $mod+Shift+6 exec ~/utils/bin/xmove2workspace 6 && ~/utils/bin/xworkspace 6 && $move_sfx
+bindsym $mod+Shift+7 exec ~/utils/bin/xmove2workspace 7 && ~/utils/bin/xworkspace 7 && $move_sfx
+bindsym $mod+Shift+8 exec ~/utils/bin/xmove2workspace 8 && ~/utils/bin/xworkspace 8 && $move_sfx
+bindsym $mod+Shift+9 exec ~/utils/bin/xmove2workspace 9 && ~/utils/bin/xworkspace 9 && $move_sfx
+bindsym $mod+Shift+0 exec ~/utils/bin/xmove2workspace 10 && ~/utils/bin/xworkspace 10 && $move_sfx
 bindsym $mod+ampersand exec ~/utils/bin/xworkspace 1 && $move_sfx
 bindsym $mod+eacute exec ~/utils/bin/xworkspace 2 && $move_sfx
 bindsym $mod+quotedbl exec ~/utils/bin/xworkspace 3 && $move_sfx
@@ -73,16 +73,16 @@ bindsym $mod+egrave exec ~/utils/bin/xworkspace 7 && $move_sfx
 bindsym $mod+underscore exec ~/utils/bin/xworkspace 8 && $move_sfx
 bindsym $mod+ccedilla exec ~/utils/bin/xworkspace 9 && $move_sfx
 bindsym $mod+agrave exec ~/utils/bin/xworkspace 10 && $move_sfx
-bindsym $mod+Shift+ampersand exec ~/utils/bin/xmove2workspace 1 && $move_sfx
-bindsym $mod+Shift+eacute exec ~/utils/bin/xmove2workspace 2 && $move_sfx
-bindsym $mod+Shift+quotedbl exec ~/utils/bin/xmove2workspace 3 && $move_sfx
-bindsym $mod+Shift+apostrophe exec ~/utils/bin/xmove2workspace 4 && $move_sfx
-bindsym $mod+Shift+parenleft exec ~/utils/bin/xmove2workspace 5 && $move_sfx
-bindsym $mod+Shift+minus exec ~/utils/bin/xmove2workspace 6 && $move_sfx
-bindsym $mod+Shift+egrave exec ~/utils/bin/xmove2workspace 7 && $move_sfx
-bindsym $mod+Shift+underscore exec ~/utils/bin/xmove2workspace 8 && $move_sfx
-bindsym $mod+Shift+ccedilla exec ~/utils/bin/xmove2workspace 9 && $move_sfx
-bindsym $mod+Shift+agrave exec ~/utils/bin/xmove2workspace 10 && $move_sfx
+bindsym $mod+Shift+ampersand exec ~/utils/bin/xmove2workspace 1 && ~/utils/bin/xworkspace 1 && $move_sfx
+bindsym $mod+Shift+eacute exec ~/utils/bin/xmove2workspace 2 && ~/utils/bin/xworkspace 2 && $move_sfx
+bindsym $mod+Shift+quotedbl exec ~/utils/bin/xmove2workspace 3 && ~/utils/bin/xworkspace 3 && $move_sfx
+bindsym $mod+Shift+apostrophe exec ~/utils/bin/xmove2workspace 4 && ~/utils/bin/xworkspace 4 && $move_sfx
+bindsym $mod+Shift+parenleft exec ~/utils/bin/xmove2workspace 5 && ~/utils/bin/xworkspace 5 && $move_sfx
+bindsym $mod+Shift+minus exec ~/utils/bin/xmove2workspace 6 && ~/utils/bin/xworkspace 6 && $move_sfx
+bindsym $mod+Shift+egrave exec ~/utils/bin/xmove2workspace 7 && ~/utils/bin/xworkspace 7 && $move_sfx
+bindsym $mod+Shift+underscore exec ~/utils/bin/xmove2workspace 8 && ~/utils/bin/xworkspace 8 && $move_sfx
+bindsym $mod+Shift+ccedilla exec ~/utils/bin/xmove2workspace 9 && ~/utils/bin/xworkspace 9 && $move_sfx
+bindsym $mod+Shift+agrave exec ~/utils/bin/xmove2workspace 10 && ~/utils/bin/xworkspace 10 && $move_sfx
 bindsym $mod+f fullscreen
 bindsym XF86AudioRaiseVolume exec $ui_dir/control/audio.fish volume increase 2.5 && $move_sfx
 bindsym XF86AudioLowerVolume exec $ui_dir/control/audio.fish volume decrease 2.5 && $move_sfx

@@ -29,6 +29,7 @@ docker
 docker-buildx
 docker-compose
 docx2txt
+dosbox-staging
 downgrade
 evdi-dkms
 fakeroot
@@ -36,6 +37,7 @@ firefox
 fish
 fish-nvm
 flatpak
+fluidsynth
 foot
 gcc
 gdb

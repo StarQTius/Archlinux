@@ -26,7 +26,7 @@ for file in (find /usr/share/applications -name "*.desktop")
     | $name + " — " + .Name + ":::" + $comment + ":::" + .Exec'
 end \
 | fzf \
-  --delimiter=":::" --with-nth="{1}" \
+  --ignore-case --delimiter=":::" --with-nth="{1}" \
   --preview="echo {2}" --preview-window="up,5,wrap" --preview-wrap-sign="" \
 | string replace --regex "^.*:::.*:::(.*)\$" "\$1" \
 | string replace --regex "%[fFuU]" "" \

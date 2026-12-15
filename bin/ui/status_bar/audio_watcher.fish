@@ -6,6 +6,7 @@ set ui_dir $HOME/bin/ui
 
 mkfifo audio_watcher.pipe
 
+sleep 1
 $ui_dir/control/audio.fish refresh &
 
 while true
