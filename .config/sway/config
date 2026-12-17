@@ -119,7 +119,7 @@ exec --no-startup-id systemctl --user import-environment
 exec awww-daemon
 exec_always mako
 exec_always autotiling
-exec sleep 1 && pw-play /home/paulin/Media/ui_startup.wav --volume=0.6
+exec sleep 1.5 && pw-play /home/paulin/Media/ui_startup.wav --volume=0.6
 exec $ui_dir/idle_widget.fish "$transparent_color" "$selected_border_color" "$font_color" "$hint_border_color"
 exec zapzap
 exec signal-desktop

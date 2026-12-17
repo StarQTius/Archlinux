@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cursor_x="${1:?Missing cursor-x}"
+cursor_y="${2:?Missing cursor-y}"
+scrolled_by="${3:?Missing cursor-y}"
+
+cat | nvim \
+    --cmd 'set eventignore=FileType' \
+    -c 'nnoremap q ZQ' \
+    -c 'call nvim_open_term(0, {})' \
+    -c 'set nomodified nolist' \
+    -c "lua vim.defer_fn(function() vim.api.nvim_win_set_cursor(0, {$((cursor_y + scrolled_by)), ${cursor_x}}) end, 20)" \
+    -

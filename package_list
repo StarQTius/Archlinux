@@ -53,11 +53,15 @@ inetutils
 intel-media-driver
 jq
 kitty
+lib32-glu
+lib32-gnutls
+lib32-vulkan-intel
 libbsd
 linux
 linux-firmware
 linux-headers
 lshw
+lutris
 make
 mako
 man-db
@@ -115,6 +119,8 @@ vifm
 vim
 vlc
 vlc-plugin-ffmpeg
+vulkan-intel
+vulkan-tools
 wev
 wiremix
 wireplumber
