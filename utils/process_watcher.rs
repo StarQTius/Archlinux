@@ -1,4 +1,4 @@
-use sysinfo::{RefreshKind, ProcessRefreshKind, System, MINIMUM_CPU_UPDATE_INTERVAL};
+use sysinfo::{RefreshKind, ProcessRefreshKind, System};
 use std::thread;
 use std::time::Duration;
 use std::fs::OpenOptions;
@@ -51,7 +51,7 @@ fn main() {
             full_unit.repeat(full_unit_count) + units[last_unit_size],
             );
 
-            thread::sleep(MINIMUM_CPU_UPDATE_INTERVAL / 3);
+            thread::sleep(Duration::from_millis(1000) / 3);
         }
     }
 }
