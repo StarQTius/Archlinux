@@ -7,7 +7,7 @@ if test -n "$(pgrep --exact $this_script --ignore-ancestors)"
   exit 1
 end
 
-for file in (find /usr/share/applications -name "*.desktop")
+for file in (find /usr/share/applications "$HOME/.local/share/flatpak/exports/share/applications/" -name "*.desktop")
   cat "$file" \
   | dasel -i ini -o json \
   | jq -r '
