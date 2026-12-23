@@ -53,7 +53,7 @@ services:
     command: bash
   debug_unitary:
     extends: base
-    command: gdb build_clang/test/upd_unitary
+    command: gdb -ex "tui new-layout vsplit src 1 cmd 1" -ex "layout vsplit" -ex "catch throw" -ex "focus cmd" -ex "b error" build_clang/test/upd_unitary
   debug_dynamixel2:
     extends: base
     command: gdb build_clang/example/Dynamixel2
