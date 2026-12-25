@@ -3,7 +3,7 @@
 argparse -- $argv
   
 while true
-  set date (date +'%A%e %B %Y - %H:%M')
+  set date (date +'%A %e %B %Y - %H:%M')
   printf "clock %s \n" $date > status_bar.pipe
   
   set elapsed_seconds (date +'%S')
