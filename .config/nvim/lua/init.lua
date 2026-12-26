@@ -239,7 +239,7 @@ function open(path)
     path = path:sub(2, -2)
   end
 
-  gitp = path:gmatch("[ab](/[^:]*)")()
+  gitp = path:gmatch("^[ab](/[^:]*)")()
   if gitp then
     path = vim.fn.getcwd() .. gitp
   end
@@ -274,6 +274,9 @@ end
 vim.api.nvim_create_autocmd({"VimEnter"}, {
   pattern = "*",
   callback = function()
+    if vim.env.KITTY_SCROLLBACK_NVIM == "true" then
+      return -- skip auto-terminal when launched by kitty-scrollback
+    end
     local stdin_is_tty = vim.fn.has("ttyin") == 1
     if vim.fn.argc() == 0 and stdin_is_tty then
       vim.cmd("tabnew")
